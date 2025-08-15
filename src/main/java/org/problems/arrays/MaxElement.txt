@@ -1,0 +1,9 @@
+Problem 2: Find Maximum Element in Array
+Difficulty: Easy
+
+Description: Find the largest number in an array.
+
+Example:
+
+Input: [3, 7, 2, 9, 4]
+Output: 9

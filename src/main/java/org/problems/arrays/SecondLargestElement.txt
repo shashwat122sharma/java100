@@ -1,0 +1,6 @@
+Problem: Find Second Largest Element
+Difficulty: Easy
+Example:
+
+Input: [3, 7, 2, 9, 4]
+Output: 7

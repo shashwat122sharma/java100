@@ -1,0 +1,7 @@
+Problem 7: Rotate Array by K Positions
+
+Difficulty: Medium
+Example:
+
+Input: [1, 2, 3, 4, 5], k = 2
+Output: [4, 5, 1, 2, 3]
